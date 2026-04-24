@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <title>Todo</title>
+  </head>
+  <body>
+    <header class="flex justify-center">
+      <div class="bg-blue-300 text-black p-4 rounded-4xl w-fit mt-3">
+        <h1 class="text-2xl">My Today's Target</h1>
+      </div>
+    </header>
+    <div class="ml-10 items-center">
+      <label for="date" class="text-indigo-400 text-3xl">Date: </label>
+      <input
+        type="date"
+        id="date"
+        class="border border-b-gray-500 bg-gray-300 rounded-full hover:bg-white py-2 px-3"
+      />
+    </div>
+    <section class="relative">
+      <div class="flex items-center border-black shadow-gray-700">
+        <button
+          id="menuBtn"
+          class="text-2xl fixed top-44 left-4 z-40 p-3 flex items-center gap-2 bg-gray-200 rounded-2xl hover:bg-gray-300"
+        >
+          ☰
+          <span id="filter" class="text-xl">All</span>
+        </button>
+        <div
+          id="sidebar"
+          class="fixed top-44 left-0 h-full z-50 w-64 bg-white text-black p-6 transform -translate-x-full transition-transform duration-300"
+        >
+          <ul class="space-y-0.5">
+            <li
+              id="all"
+              class="text-black text-xl cursor-pointer hover:bg-blue-400 hover:text-white rounded-full p-1"
+            >
+              All
+            </li>
+            <li
+              id="pending"
+              class="text-black text-xl cursor-pointer hover:bg-blue-400 hover:text-white rounded-full p-1"
+            >
+              Pending
+            </li>
+            <li
+              id="complete"
+              class="text-black text-xl cursor-pointer hover:bg-blue-400 hover:text-white rounded-full p-1"
+            >
+              Completed
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <main>
+      <div class="flex gap-2 justify-center">
+        <input
+          type="text"
+          id="todo"
+          class="border border-b-black text-gray-500 hover:bg-white w-3/6 rounded-l-4xl p-4"
+          placeholder="Enter your todo"
+        />
+        <button id="addbtn" class="bg-green-400 p-4 w-20 rounded-r-4xl">
+          Add
+        </button>
+      </div>
+      <div class="p-2 w-full flex justify-center">
+        <ul id="todoList" class="space-y-2 w-full flex flex-col p-2">
+
+        </ul>
+      </div>
+    </main>
+    <script src="script2.js"></script>
+  </body>
+</html>
